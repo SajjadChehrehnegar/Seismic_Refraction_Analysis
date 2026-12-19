@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: "Seismic Refraction Analysis"
+authors:
+  - family-names: "Chehrehnegar"
+    given-names: "Sajjad"
+version: 1.0.0
+date-released: 2026-12-19
+license: MIT
+repository-code: "https://github.com/<YOUR-USERNAME>/seismic-refraction-analysis"

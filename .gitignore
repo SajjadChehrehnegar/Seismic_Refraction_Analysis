@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local data and potentially restricted seismic records
+data/*.sgy
+data/*.segy
+data/*.su
+
+# Generated outputs (keep directory placeholder)
+results/*
+!results/.gitkeep
+
+# Logs
+*.log
